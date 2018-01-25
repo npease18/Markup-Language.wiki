@@ -41,6 +41,7 @@ Acceptable Values are center, left, and right
 To apply a animation, just set the class to the name of the animation  
 i.e `<p class="rgb">Test</p>`  
 This would display the work test in a red, then blue, then green text color  
+Acceptable Values Are rgb  
 
 # More To Come!
 
