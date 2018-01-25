@@ -37,7 +37,12 @@ i.e `<p class="center">Test</p>`
 This would display the word test centered  
 Acceptable Values are center, left, and right  
 
-# MORE TO COME IN V.2
+## Animations
+To apply a animation, just set the class to the name of the animation  
+i.e `<p class="rgb">Test</p>`  
+This would display the work test in a red, then blue, then green text color  
+
+# More To Come!
 
 
 
